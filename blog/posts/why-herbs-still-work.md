@@ -13,9 +13,9 @@ In a world dominated by pharmaceutical companies and laboratory-synthesised drug
 
 ## The Problem With Relying Only on Pharmaceuticals
 
-Pharmaceutical drugs are designed to target specific symptoms. They work quickly, and in emergencies, they save lives. But for chronic conditions - digestive issues, hormonal imbalances, stress-related illnesses, recurring infections - they often mask the problem rather than addressing the root cause.
+Pharmaceutical drugs are designed to target specific symptoms. They work quickly, and in emergencies, they save lives.
 
-Many people find themselves on medication for years, managing symptoms without ever truly healing. Side effects pile up. The body becomes dependent. And the original question - *why is this happening in the first place?* - goes unanswered.
+Many people find themselves on medication for years, managing symptoms without ever truly healing. Side effects pile up. And the original question - *why is this happening in the first place?* - goes unanswered.
 
 ## What Traditional Herbal Medicine Does Differently
 
@@ -23,11 +23,11 @@ Herbal medicine doesn't just treat symptoms. It works with the body's natural sy
 
 For example:
 
-- **Bitter leaf** (Vernonia amygdalina) has been shown to have anti-malarial, anti-diabetic, and anti-inflammatory properties - validated by multiple peer-reviewed studies.
+- **Bitter leaf** (Vernonia amygdalina) has been shown to have anti-malarial, anti-diabetic, and anti-inflammatory properties, and has been studied in laboratory and small human studies, though more research is needed.
 - **Moringa** (Moringa oleifera) contains all nine essential amino acids and is rich in iron, calcium, and vitamins A and C.
 - **Ginger** (Zingiber officinale) is one of the most well-researched anti-nausea and anti-inflammatory herbs in the world.
 
-These aren't folk tales. They're backed by science - but they've been used for centuries before any lab confirmed them.
+Many of these herbs have been studied, and research is ongoing. They've been used for centuries, long before any lab confirmed them.
 
 ## Herbs and Pharmaceuticals Can Work Together
 

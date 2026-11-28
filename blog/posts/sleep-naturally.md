@@ -11,17 +11,17 @@ cta_text: "Let's talk about what's keeping you awake and find the right herbs fo
 
 If you've ever lain awake at 2am staring at the ceiling, you know how devastating poor sleep can be. It affects your mood, your energy, your focus, your health - everything. And while sleeping pills promise quick relief, they often come with dependency, grogginess, and a list of side effects nobody warns you about.
 
-The good news? Certain herbs have been used for centuries to promote deep, restorative sleep - and they actually work.
+The good news? Certain herbs have been used for centuries to promote deep, restorative sleep - and many people find them helpful.
 
 ## Why Herbs for Sleep?
 
-Herbal sleep remedies work differently from pharmaceutical ones. Instead of forcing the brain into sedation, they calm the nervous system, reduce anxiety, and create the conditions your body needs to fall asleep naturally. The result is sleep that feels genuine - not chemically induced.
+Herbal sleep remedies work differently from pharmaceutical ones. Instead of forcing the brain into sedation, they calm the nervous system, reduce anxiety, and create the conditions your body needs to fall asleep naturally. The result is sleep that feels genuine.
 
 ## Herbs That Help You Sleep
 
 ### Valerian Root
 
-One of the most studied herbs for sleep, valerian root increases levels of GABA in the brain - a neurotransmitter that promotes relaxation. Studies show it can reduce the time it takes to fall asleep and improve sleep quality without morning grogginess.
+One of the most studied herbs for sleep, valerian root increases levels of GABA in the brain - a neurotransmitter that promotes relaxation. Some studies suggest it may help reduce the time it takes to fall asleep and improve sleep quality.
 
 ### Chamomile
 

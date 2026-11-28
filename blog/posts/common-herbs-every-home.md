@@ -9,19 +9,19 @@ cta_heading: "Want to try any of these herbs?"
 cta_text: "We source, prepare, and guide you on the right herbs for your body. Let's talk."
 ---
 
-Nigeria is blessed with an abundance of medicinal plants. For generations, our grandmothers and traditional healers have used these herbs to treat everything from malaria to indigestion. Yet many of us have lost touch with this knowledge.
+Nigeria is blessed with an abundance of medicinal plants. For generations, our grandmothers and traditional healers have used these herbs for everyday wellbeing and comfort. Yet many of us have lost touch with this knowledge.
 
 Here are five herbs that every Nigerian home should have on hand - and how to use them safely.
 
 ## 1. Bitter Leaf (Vernonia amygdalina)
 
-Perhaps the most well-known Nigerian herb, bitter leaf is a powerhouse of health benefits. It's used to manage diabetes, fight malaria, improve digestion, and boost immunity. The leaves can be washed to reduce bitterness and eaten as a vegetable, or squeezed to extract the juice for drinking.
+Perhaps the most well-known Nigerian herb, bitter leaf is a powerhouse of health benefits. It's used to support digestion and general wellbeing. The leaves can be washed to reduce bitterness and eaten as a vegetable, or squeezed to extract the juice for drinking.
 
-**Best for:** Digestive health, blood sugar management, immune support.
+**Best for:** Digestive comfort, traditional use as a bitter tonic.
 
 ## 2. Moringa (Moringa oleifera)
 
-Often called the "miracle tree," moringa leaves contain more vitamin C than oranges, more potassium than bananas, and more calcium than milk. It's anti-inflammatory, rich in antioxidants, and supports overall energy levels. The leaves can be dried and powdered, then added to food or drinks.
+Often called the "miracle tree," moringa is a nutrient-rich leaf. It's anti-inflammatory, rich in antioxidants, and supports overall energy levels. The leaves can be dried and powdered, then added to food or drinks.
 
 **Best for:** Nutritional supplementation, energy, anti-inflammation.
 
@@ -39,12 +39,16 @@ The golden spice that's taken the world by storm - and for good reason. Curcumin
 
 ## 5. Neem (Azadirachta indica)
 
-Neem is nature's pharmacy. Its leaves, bark, and seeds are used to treat skin conditions, purify blood, fight infections, and support oral health. Neem leaves can be boiled and the water used as a wash for skin issues, or chewed fresh for detoxification.
+Neem is nature's pharmacy. Its leaves are traditionally used for skin conditions and to support oral health. Neem leaves can be boiled and the water used as a wash for skin, or chewed fresh for oral care.
 
-**Best for:** Skin health, blood purification, oral health, detoxification.
+**Best for:** Skin wash, oral health.
+
+Neem is not recommended during pregnancy or for young children.
 
 ## A Word of Caution
 
-While these herbs are natural, they are not without potency. Proper dosage matters. If you're pregnant, nursing, on medication, or managing a chronic condition, always consult with a qualified herbalist before adding new herbs to your routine.
+While these herbs are natural, they are not without potency. Proper dosage matters. If you're pregnant, nursing, on medication, or managing a chronic condition, speak to your doctor or pharmacist first, before adding new herbs to your routine.
+
+If you or your child has a fever or symptoms of malaria, go to a clinic or hospital. Do not rely on herbs.
 
 At [Mudd Cottage](/services.html), we help you understand which herbs are right for your specific situation - because wellness isn't one-size-fits-all.
