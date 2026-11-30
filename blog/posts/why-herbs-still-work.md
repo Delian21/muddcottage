@@ -15,7 +15,7 @@ In a world dominated by pharmaceutical companies and laboratory-synthesised drug
 
 Pharmaceutical drugs are designed to target specific symptoms. They work quickly, and in emergencies, they save lives.
 
-Many people find themselves on medication for years, managing symptoms without ever truly healing. Side effects pile up. And the original question - *why is this happening in the first place?* - goes unanswered.
+Side effects pile up.
 
 ## What Traditional Herbal Medicine Does Differently
 
@@ -37,6 +37,6 @@ At Mudd Cottage, we don't tell people to throw away their medications. We work a
 
 ## The Takeaway
 
-Herbs still work because they've always worked. They're not a trend or a fad - they're the oldest form of medicine known to humanity. And in a world that's increasingly turning back to natural solutions, there's never been a better time to explore what plants can do for your body.
+Herbs have been used for generations, and interest in them is growing. They're not a trend or a fad - they're the oldest form of medicine known to humanity. And in a world that's increasingly turning back to natural solutions, there's never been a better time to explore what plants can do for your body.
 
 If you're curious about how herbal medicine could support your health, [reach out to us](https://wa.me/2348028027119?text=Hello%2C%20I%20read%20your%20blog%20about%20herbs%20and%20I%27d%20like%20to%20learn%20more). We're always happy to have a conversation.

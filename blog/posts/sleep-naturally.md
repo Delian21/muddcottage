@@ -1,9 +1,9 @@
 ---
-title: "Sleep Naturally: Herbs That Actually Help You Rest"
+title: "Sleep Naturally: Herbs Traditionally Used for Rest"
 date: 2026-09-01
 category: "Remedies"
 thumbnail: "/images/herbs3.jpg"
-description: "Insomnia doesn't always need pills. Certain herbal blends calm the nervous system and promote deep, restorative sleep - without the side effects."
+description: "Insomnia doesn't always need pills. Certain herbal blends calm the nervous system and promote deep, restorative sleep."
 readTime: "4 min read"
 cta_heading: "Struggling with sleep?"
 cta_text: "Let's talk about what's keeping you awake and find the right herbs for you."

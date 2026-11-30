@@ -15,7 +15,7 @@ Here are five herbs that every Nigerian home should have on hand - and how to us
 
 ## 1. Bitter Leaf (Vernonia amygdalina)
 
-Perhaps the most well-known Nigerian herb, bitter leaf is a powerhouse of health benefits. It's used to support digestion and general wellbeing. The leaves can be washed to reduce bitterness and eaten as a vegetable, or squeezed to extract the juice for drinking.
+Perhaps the most well-known Nigerian herb, bitter leaf is a widely used traditional leaf. It's used to support digestion and general wellbeing. The leaves can be washed to reduce bitterness and eaten as a vegetable, or squeezed to extract the juice for drinking.
 
 **Best for:** Digestive comfort, traditional use as a bitter tonic.
 
@@ -33,9 +33,9 @@ Ginger is one of the most versatile herbs in any kitchen. It aids digestion, rel
 
 ## 4. Turmeric (Curcuma longa)
 
-The golden spice that's taken the world by storm - and for good reason. Curcumin, the active compound in turmeric, is a powerful anti-inflammatory and antioxidant. It supports joint health, brain function, and heart health. Always combine with a pinch of black pepper to boost absorption.
+The golden spice that's taken the world by storm - and for good reason. Curcumin, the active compound in turmeric, is a powerful anti-inflammatory and antioxidant. It is traditionally used to support joint comfort and general wellbeing. Always combine with a pinch of black pepper to boost absorption.
 
-**Best for:** Inflammation, joint pain, brain health, heart health.
+**Best for:** Joint comfort, general wellbeing.
 
 ## 5. Neem (Azadirachta indica)
 
