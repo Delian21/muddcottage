@@ -25,7 +25,7 @@ One of the most studied herbs for sleep, valerian root increases levels of GABA 
 
 ### Chamomile
 
-Chamomile tea before bed is a tradition in many cultures, and for good reason. It contains apigenin, an antioxidant that binds to receptors in the brain, traditionally used to promote sleepiness. It's gentle enough for daily use.
+Chamomile tea before bed is a tradition in many cultures, and for good reason. It contains apigenin, an antioxidant that binds to receptors in the brain, and the tea is traditionally used to promote sleepiness. It's gentle enough for daily use.
 
 ### Lemon Balm
 
