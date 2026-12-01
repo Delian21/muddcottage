@@ -1,2 +1,5 @@
 # Freebuff workspace config
 .freebuff/
+
+# Generated page captures (local only)
+screenshots/
