@@ -228,8 +228,8 @@
 
   function showFallback() {
     allPosts = [
-      { slug: 'why-herbs-still-work', image: 'images/herbs1.jpg', category: 'Herbal Medicine', date: '2026-08-15', title: 'Why Herbs Still Work in a World of Pharmaceuticals', description: 'For centuries, communities relied on plants for healing. Modern science is now catching up.' },
-      { slug: 'common-herbs-every-home', image: 'images/herbs2.jpg', category: 'Wellness', date: '2026-08-28', title: '5 Common Herbs Every Nigerian Home Should Have', description: 'From bitter leaf to moringa, these everyday plants pack surprising healing power.' },
+      { slug: 'why-herbs-still-work', image: 'images/herbs1.jpg', category: 'Herbal Medicine', date: '2026-08-15', title: 'Why Herbs Still Work in a World of Pharmaceuticals', description: 'For centuries, communities relied on plants for wellbeing. Modern science is now catching up.' },
+      { slug: 'common-herbs-every-home', image: 'images/herbs2.jpg', category: 'Wellness', date: '2026-08-28', title: '5 Common Herbs Every Nigerian Home Should Have', description: 'From bitter leaf to moringa, these everyday plants pack surprising everyday value.' },
       { slug: 'sleep-naturally', image: 'images/herbs3.jpg', category: 'Remedies', date: '2026-09-01', title: 'Sleep Naturally: Herbs Traditionally Used for Rest', description: 'Insomnia does not always need pills. Certain herbal blends calm the nervous system.' }
     ];
     buildChips();

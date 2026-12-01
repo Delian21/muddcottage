@@ -3,7 +3,7 @@ title: "Why Herbs Still Work in a World of Pharmaceuticals"
 date: 2026-08-15
 category: "Herbal Medicine"
 thumbnail: "/images/herbs1.jpg"
-description: "For centuries, communities relied on plants for healing. Modern science is now catching up - validating what traditional healers have known all along."
+description: "For centuries, communities relied on plants for wellbeing. Modern science is now catching up - validating what traditional healers have known all along."
 readTime: "5 min read"
 cta_heading: "Have a question about herbs?"
 cta_text: "We'd love to hear from you. Message us on WhatsApp or visit our contact page."
@@ -15,15 +15,13 @@ In a world dominated by pharmaceutical companies and laboratory-synthesised drug
 
 Pharmaceutical drugs are designed to target specific symptoms. They work quickly, and in emergencies, they save lives.
 
-Side effects pile up.
-
 ## What Traditional Herbal Medicine Does Differently
 
-Herbal medicine doesn't just treat symptoms. It works with the body's natural systems to restore balance. A good herbalist doesn't just hand you a remedy - they ask questions, understand your lifestyle, your diet, your stress levels, and then formulate something that addresses the whole picture.
+It works with the body's natural systems to restore balance. A good herbalist doesn't just hand you a remedy - they ask questions, understand your lifestyle, your diet, your stress levels, and then formulate something that addresses the whole picture.
 
 For example:
 
-- **Bitter leaf** (Vernonia amygdalina) has been shown to have anti-malarial, anti-diabetic, and anti-inflammatory properties, and has been studied in laboratory and small human studies, though more research is needed.
+- **Bitter leaf** (Vernonia amygdalina) has been studied for a range of properties, mostly in laboratory and small studies, and more research is needed.
 - **Moringa** (Moringa oleifera) contains all nine essential amino acids and is rich in iron, calcium, and vitamins A and C.
 - **Ginger** (Zingiber officinale) is one of the most well-researched anti-nausea and anti-inflammatory herbs in the world.
 

@@ -3,7 +3,7 @@ title: "5 Common Herbs Every Nigerian Home Should Have"
 date: 2026-08-28
 category: "Wellness"
 thumbnail: "/images/herbs2.jpg"
-description: "From bitter leaf to moringa, these everyday plants pack surprising healing power. Here's how to use them safely and effectively."
+description: "From bitter leaf to moringa, these everyday plants pack surprising everyday value. Here's how to use them safely and effectively."
 readTime: "6 min read"
 cta_heading: "Want to try any of these herbs?"
 cta_text: "We source, prepare, and guide you on the right herbs for your body. Let's talk."
@@ -27,13 +27,13 @@ Often called the "miracle tree," moringa is a nutrient-rich leaf. It's anti-infl
 
 ## 3. Ginger (Zingiber officinale)
 
-Ginger is one of the most versatile herbs in any kitchen. It aids digestion, relieves nausea, reduces inflammation, and supports respiratory health. Fresh ginger can be sliced into hot water for tea, added to soups, or chewed raw for sore throats.
+Ginger is one of the most versatile herbs in any kitchen. It is traditionally used to ease digestion and nausea. Fresh ginger can be sliced into hot water for tea, added to soups, or chewed raw for sore throats.
 
-**Best for:** Digestion, nausea, cold and flu symptoms, inflammation.
+**Best for:** Digestion, nausea, everyday comfort.
 
 ## 4. Turmeric (Curcuma longa)
 
-The golden spice that's taken the world by storm - and for good reason. Curcumin, the active compound in turmeric, is a powerful anti-inflammatory and antioxidant. It is traditionally used to support joint comfort and general wellbeing. Always combine with a pinch of black pepper to boost absorption.
+The golden spice that's taken the world by storm - and for good reason. Curcumin, the active compound in turmeric, is an antioxidant traditionally used in cooking and herbal practice. It is traditionally used to support joint comfort and general wellbeing. Always combine with a pinch of black pepper to boost absorption.
 
 **Best for:** Joint comfort, general wellbeing.
 
