@@ -507,6 +507,31 @@ nav a:hover::after, nav a.active::after { width: 100%; }
   100% { top: 105%; transform: translateX(80px) rotate(360deg); opacity: 0; }
 }
 
+/* Narrow screens: the hero eyebrow runs across the middle of the column, so
+   keep the drifting leaves faint and push them to the right-hand side. */
+@media (max-width: 768px) {
+  .leaf-particle {
+    opacity: 0.06;
+    animation-name: float-leaf-soft;
+  }
+
+  .leaf-particle:nth-child(1) { left: 64%; }
+  .leaf-particle:nth-child(2) { left: 76%; }
+  .leaf-particle:nth-child(3) { left: 88%; }
+  .leaf-particle:nth-child(4) { left: 58%; }
+  .leaf-particle:nth-child(5) { left: 70%; }
+  .leaf-particle:nth-child(6) { left: 94%; }
+  .leaf-particle:nth-child(7) { left: 82%; }
+  .leaf-particle:nth-child(8) { left: 90%; }
+
+  @keyframes float-leaf-soft {
+    0% { top: -5%; transform: translateX(0) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.06; }
+    90% { opacity: 0.06; }
+    100% { top: 105%; transform: translateX(80px) rotate(360deg); opacity: 0; }
+  }
+}
+
 .hero .container {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -2100,14 +2125,15 @@ footer {
   /* Blog post: clear the fixed header */
   .blog-post { padding: 100px 0 80px; }
 
-  /* WhatsApp float: hovers just above the bottom, level with the footer social icons */
+  /* WhatsApp float: small and tucked into the bottom-right corner, so it
+     covers as little of the reading column as possible. */
   .whatsapp-float {
-    bottom: 20px;
-    right: 12px;
-    width: 52px;
-    height: 52px;
+    bottom: 16px;
+    right: 10px;
+    width: 44px;
+    height: 44px;
   }
-  .whatsapp-float svg { width: 22px; height: 22px; }
+  .whatsapp-float svg { width: 20px; height: 20px; }
   nav .logo-text { color: var(--text-dark) !important; }
   nav .logo-text span { color: var(--green-mid) !important; }
   nav .btn-whatsapp {
@@ -2182,6 +2208,10 @@ footer {
   .float-card-1 { right: 8px; }
   .float-card-2 { left: 8px; }
   .contact-form-card { padding: 28px; }
+
+  /* End-of-page breathing room: the fixed widgets sit in the bottom corners,
+     so keep the last lines of the page clear of them. */
+  footer { padding-bottom: 104px; }
 }
 
 @media (max-width: 480px) {
@@ -2257,6 +2287,50 @@ footer {
 .theme-toggle.show-sun .icon-sun { display: block; }
 .theme-toggle.show-moon .icon-moon { display: block; }
 .theme-toggle.show-monitor .icon-monitor { display: block; }
+
+/* Narrow screens: shrink the toggle so it stops covering whole words, and
+   tuck it into the bottom-left corner opposite the WhatsApp float. */
+@media (max-width: 768px) {
+  .theme-toggle {
+    bottom: 16px;
+    left: 10px;
+    width: 30px;
+    height: 30px;
+  }
+
+  .theme-toggle svg,
+  .theme-toggle i[data-lucide] {
+    width: 15px;
+    height: 15px;
+  }
+}
+
+/* Small phones: widen the side gutters slightly so the two fixed corner
+   buttons sit in the margin and never on top of a line of text. */
+@media (max-width: 480px) {
+  .container { padding: 0 40px; }
+
+  .whatsapp-float {
+    bottom: 14px;
+    right: 4px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .whatsapp-float svg { width: 17px; height: 17px; }
+
+  .theme-toggle {
+    bottom: 16px;
+    left: 8px;
+    width: 30px;
+    height: 30px;
+  }
+
+  /* With narrower gutters the hero image is a little smaller, so separate the
+     two floating cards vertically instead of letting them overlap. */
+  .float-card-1 { top: 72px; }
+  .float-card-2 { bottom: 24px; }
+}
 
 /* Wide screens: keep the toggle out of the thumb's way by parking it just
    under the header on the right. */
