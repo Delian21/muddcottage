@@ -980,6 +980,17 @@ nav a:hover::after, nav a.active::after { width: 100%; }
 .service-card p { font-size: 0.95rem; margin-bottom: 24px; }
 .service-card .btn { font-size: 0.85rem; padding: 12px 24px; }
 
+/* Detail cards on the Services page: equal-height columns whose buttons line
+   up along the bottom edge of the row. */
+.services-grid--detail .service-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.services-grid--detail .service-card-cta {
+  margin-top: auto;
+}
+
 /* ===== Testimonials ===== */
 .testimonials {
   padding: 100px 0;
@@ -1908,16 +1919,16 @@ footer {
 .facebook-card {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   gap: 6px;
   max-width: 340px;
-  margin: 0 auto 24px;
+  margin: 0 0 24px;
   padding: 36px 28px;
   border-radius: var(--radius-lg);
   background: var(--white);
   border: 1px solid var(--green-pale);
   box-shadow: var(--shadow-lg);
-  text-align: center;
+  text-align: left;
   text-decoration: none;
   color: var(--text-dark);
   transition: all var(--transition);
@@ -2287,6 +2298,26 @@ footer {
 .theme-toggle.show-sun .icon-sun { display: block; }
 .theme-toggle.show-moon .icon-moon { display: block; }
 .theme-toggle.show-monitor .icon-monitor { display: block; }
+
+/* ===== Five-card grids: centre the orphaned last row so the row does not
+   leave an empty cell on the right ===== */
+@media (min-width: 769px) {
+  .grid--five {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+  }
+
+  .grid--five > * {
+    flex: 0 1 calc((100% - 64px) / 3);
+    min-width: 0;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
+  .grid--five > * { flex-basis: calc((100% - 32px) / 2); }
+}
 
 /* Narrow screens: shrink the toggle so it stops covering whole words, and
    tuck it into the bottom-left corner opposite the WhatsApp float. */
