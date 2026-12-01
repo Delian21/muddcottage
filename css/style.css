@@ -13,8 +13,12 @@
   --green-bright: #c4906e;
   --green-pale: #EFECE4;
   --green-bg: #EFECE4;
+  /* Text tones for the small caps label and the section subtitles: both are
+     darkened just enough to clear 4.5:1 on the light section backgrounds. */
+  --label-ink: #8b5b41;
+  --subtitle-ink: #5d645b;
   --earth-brown: #A36B4C;
-  --earth-light: #b87d5e;
+  --earth-light: #d4a07e;
   --cream: #EFECE4;
   --cream-dark: #E5E1D8;
   --text-dark: #2C362B;
@@ -167,7 +171,7 @@ p { color: var(--text-mid); font-size: 1rem; line-height: 1.8; }
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 3px;
-  color: var(--green-mid);
+  color: var(--label-ink);
   margin-bottom: 16px;
   position: relative;
   padding-left: 32px;
@@ -187,7 +191,7 @@ p { color: var(--text-mid); font-size: 1rem; line-height: 1.8; }
 
 .section-subtitle {
   font-size: 1.1rem;
-  color: var(--text-light);
+  color: var(--subtitle-ink);
   max-width: 600px;
   margin-top: 12px;
 }
@@ -1339,7 +1343,7 @@ footer {
   margin: 0 auto 32px;
   font-size: 0.78rem;
   line-height: 1.7;
-  color: rgba(255,255,255,0.45);
+  color: rgba(255,255,255,0.55);
   text-align: center;
 }
 
@@ -2400,6 +2404,8 @@ html.theme-dark {
     --green-bright: #e0b08e;
     --green-pale: #1e2a1d;
     --green-bg: #1a2419;
+    --label-ink: #c4906e;
+    --subtitle-ink: #918d87;
     --earth-brown: #c4906e;
     --earth-light: #d4a07e;
     --cream: #1a2419;
