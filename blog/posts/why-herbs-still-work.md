@@ -23,7 +23,7 @@ For example:
 
 - **Bitter leaf** (Vernonia amygdalina) has been studied for a range of properties, mostly in laboratory and small studies, and more research is needed.
 - **Moringa** (Moringa oleifera) contains all nine essential amino acids and is rich in iron, calcium, and vitamins A and C.
-- **Ginger** (Zingiber officinale) is one of the most well-researched anti-nausea and anti-inflammatory herbs in the world.
+- **Ginger** (Zingiber officinale) is widely studied for nausea.
 
 Many of these herbs have been studied, and research is ongoing. They've been used for centuries, long before any lab confirmed them.
 

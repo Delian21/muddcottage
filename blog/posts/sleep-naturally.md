@@ -3,7 +3,7 @@ title: "Sleep Naturally: Herbs Traditionally Used for Rest"
 date: 2026-09-01
 category: "Remedies"
 thumbnail: "/images/herbs3.jpg"
-description: "Insomnia doesn't always need pills. Certain herbal blends calm the nervous system and promote deep, restorative sleep."
+description: "Many people turn to herbal blends traditionally used to support restful sleep."
 readTime: "4 min read"
 cta_heading: "Struggling with sleep?"
 cta_text: "Let's talk about what's keeping you awake and find the right herbs for you."
@@ -15,7 +15,7 @@ The good news? Certain herbs have been used for centuries to promote deep, resto
 
 ## Why Herbs for Sleep?
 
-Herbal sleep remedies work differently from pharmaceutical ones. Instead of forcing the brain into sedation, they calm the nervous system, reduce anxiety, and create the conditions your body needs to fall asleep naturally. The result is sleep that feels genuine.
+Herbal sleep remedies work differently from pharmaceutical ones. Instead of forcing the brain into sedation, they are traditionally used to help people unwind and create the conditions your body needs to fall asleep naturally. The result is sleep that feels genuine.
 
 ## Herbs That Help You Sleep
 
@@ -25,15 +25,15 @@ One of the most studied herbs for sleep, valerian root increases levels of GABA 
 
 ### Chamomile
 
-Chamomile tea before bed is a tradition in many cultures, and for good reason. It contains apigenin, an antioxidant that binds to receptors in the brain, promoting sleepiness and reducing insomnia. It's gentle enough for daily use.
+Chamomile tea before bed is a tradition in many cultures, and for good reason. It contains apigenin, an antioxidant that binds to receptors in the brain, traditionally used to promote sleepiness. It's gentle enough for daily use.
 
 ### Lemon Balm
 
-A member of the mint family, lemon balm reduces stress and anxiety while promoting calm. It's often combined with valerian root for enhanced effect. A warm cup of lemon balm tea 30 minutes before bed can make a noticeable difference.
+A member of the mint family, lemon balm is traditionally used to ease stress and promote calm. It's often combined with valerian root for enhanced effect. A warm cup of lemon balm tea 30 minutes before bed can make a noticeable difference.
 
 ### Passionflower
 
-Passionflower increases GABA levels, similar to valerian. It's particularly effective for people whose sleeplessness is driven by an overactive mind - that constant racing of thoughts that won't quiet down.
+Passionflower increases GABA levels, similar to valerian. It is traditionally used by people whose sleeplessness comes with a racing mind - that constant racing of thoughts that won't quiet down.
 
 ## What We Recommend at Mudd Cottage
 

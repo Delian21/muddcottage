@@ -3,7 +3,7 @@ title: "5 Common Herbs Every Nigerian Home Should Have"
 date: 2026-08-28
 category: "Wellness"
 thumbnail: "/images/herbs2.jpg"
-description: "From bitter leaf to moringa, these everyday plants pack surprising everyday value. Here's how to use them safely and effectively."
+description: "From bitter leaf to moringa, these everyday plants pack surprising value. Here's how to use them safely and effectively."
 readTime: "6 min read"
 cta_heading: "Want to try any of these herbs?"
 cta_text: "We source, prepare, and guide you on the right herbs for your body. Let's talk."
@@ -21,9 +21,9 @@ Perhaps the most well-known Nigerian herb, bitter leaf is a widely used traditio
 
 ## 2. Moringa (Moringa oleifera)
 
-Often called the "miracle tree," moringa is a nutrient-rich leaf. It's anti-inflammatory, rich in antioxidants, and supports overall energy levels. The leaves can be dried and powdered, then added to food or drinks.
+Often called the "miracle tree," moringa is a nutrient-rich leaf. It is rich in antioxidants and traditionally used for everyday energy. The leaves can be dried and powdered, then added to food or drinks.
 
-**Best for:** Nutritional supplementation, energy, anti-inflammation.
+**Best for:** Nutritional supplementation, everyday energy.
 
 ## 3. Ginger (Zingiber officinale)
 
